@@ -1,0 +1,16 @@
+{
+    "group_id": "demo-group",
+    "student_ids": [
+        "s0000001",
+        "s0000002"
+    ],
+    "device_id": "demo-rpi5",
+    "monitor_interval_seconds": 60,
+    "alert_cooldown_seconds": 300,
+    "thresholds": {
+        "cpu_temperature": 75.0,
+        "cpu_usage": 90.0,
+        "ram_usage": 85.0,
+        "disk_usage": 90.0
+    }
+}
