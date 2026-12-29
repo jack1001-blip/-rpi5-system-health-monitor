@@ -1,0 +1,8 @@
+{
+  "sql": "SELECT * FROM 'demo/system-health'",
+  "awsIotSqlVersion": "2016-03-23",
+  "ruleDisabled": false,
+  "actions": [
+    {"lambda": {"functionArn": "arn:aws:lambda:REGION:ACCOUNT_ID:function:SystemHealthIngest"}}
+  ]
+}
